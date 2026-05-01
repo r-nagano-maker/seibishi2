@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width,
+                 initial-scale=1.0">
+
+  <title>燃焼室問題</title>
+
+  <link rel="stylesheet"
+        href="../css/style.css">
+
+</head>
+
+<body>
+
+  <script src="../js/protect.js"></script>
+
+  <div class="question-page">
+
+    <!-- 問題番号 -->
+
+    <h1
+      class="question-title"
+      id="question-number">
+
+    </h1>
+
+    <!-- 問題文 -->
+
+    <div class="question-box">
+
+      <p id="question-text"></p>
+
+    </div>
+
+    <!-- 選択肢 -->
+
+    <div
+      class="choices"
+      id="choices">
+
+    </div>
+
+    <!-- 結果 -->
+
+    <div class="answer-box">
+
+      <h2 id="result"></h2>
+
+      <!-- 解説 -->
+
+      <div
+        class="explanation"
+        id="explanation"
+        style="display:none;">
+
+        <h3>解説</h3>
+
+        <p id="explanation-text"></p>
+
+      </div>
+
+    </div>
+
+    <!-- 次へボタン -->
+
+    <button
+      class="next-button"
+      onclick="nextQuestion()">
+
+      次の問題へ
+
+    </button>
+
+    <button
+  class="review-button"
+  onclick="startReviewMode()">
+
+  間違えた問題を復習
+
+</button>
+
+  </div>
+
+  <script src="../js/questions.js"></script>
+
+  <script src="../js/quiz.js"></script>
+
+</body>
+</html>
