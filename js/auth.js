@@ -4,7 +4,7 @@ function login() {
     document.getElementById("password").value;
 
   // 好きなパスワードに変更できます
-  const correctPassword = "S2M_2025_GAS";
+  const correctPassword = "oubi";
 
   if (password === correctPassword) {
 
